@@ -1,8 +1,8 @@
 /*!
- * xq-admin-layout v1.1.4 (https://xqkeji.cn/demo/xq-adminpage)
+ * xq-admin-layout v1.1.1 (https://xqkeji.cn/demo/xq-adminpage)
  * Author xqkeji.cn
- * LICENSE SSPL-1.0
- * Copyright 2026 xqkeji.cn
+ * LICENSE AGPL-3.0-only OR LicenseRef-xqkeji-commercial
+ * Copyright 2025 xqkeji.cn
  */
  "use strict";
 (() => {
@@ -331,28 +331,33 @@
       }
       const first_li = tabs.querySelector("li:first-child");
       const first_tab = first_li.querySelector("a");
-      first_tab?.classList.add("active");
+      first_tab?.classList.add("acitve");
       const first_content_id = first_tab?.getAttribute("data-bs-target");
       const first_content = document.querySelector(first_content_id);
       if (first_content) {
-        first_content?.classList.add("active");
+        first_content?.classList.add("acitve");
       }
       if (first_li) {
         first_li.style.marginLeft = "0px";
       }
     } else {
       const tabs = document.querySelector(TAB_NAV_UL);
-      const activeTab2 = tabs.querySelector(TAB_ACTIVE);
       const closes = tabs.querySelectorAll("li a:not(.active)");
       for (const close of closes) {
         const c = close.querySelector("button.close");
-        if (c) {
-          c.click();
-        }
+        c.click();
       }
-      const activeId = activeTab2.getAttribute("id");
-      const active_id = activeId.replace("-tab", "");
-      activeTabById(active_id);
+      const tab = document.querySelector(TAB_ACTIVE);
+      tab.classList.add("acitve");
+      const content_id = tab?.getAttribute("data-bs-target");
+      const first_content = document.querySelector(content_id);
+      const first_li = tabs.querySelector("li:first-child");
+      if (first_content) {
+        first_content?.classList.add("acitve");
+      }
+      if (first_li) {
+        first_li.style.marginLeft = "0px";
+      }
     }
   };
 
