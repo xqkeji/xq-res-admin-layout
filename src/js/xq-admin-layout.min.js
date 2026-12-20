@@ -1,5 +1,5 @@
 /*!
- * xq-admin-layout v1.1.8 (https://xqkeji.cn/demo/xq-adminpage)
+ * xq-admin-layout v1.1.9 (https://xqkeji.cn/demo/xq-adminpage)
  * Author xqkeji.cn
  * LICENSE AGPL-3.0-only OR LicenseRef-xqkeji-commercial
  * Copyright 2026 xqkeji.cn
